@@ -4,10 +4,11 @@
 [![Channels](https://img.shields.io/badge/Channels-16%2B-38bdf8?style=flat-square)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-a855f7?style=flat-square)](.github/ISSUE_TEMPLATE/submit-provider.md)
+[![Follow on X](https://img.shields.io/badge/X-@GANGDANwangw-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/GANGDANwangw)
 
 持续追踪全网公开可用的 **免费 AI 模型、API 免费层额度与限时免费窗口存活状态**，重点适配 OpenAI 兼容协议与开源本地模型网关（如 [@yetone](https://github.com/yetone) 开源的 [Magpie](https://github.com/yetone/magpie)）。
 
-> **持续维护中**：所有渠道均尽量附上**实测日期、真实到账情况与已过期辟谣**。觉得有用欢迎点右上角 **Star** 防走丢，也可以关注我的 X（后续会同步更新多模型分路由配置实战）。
+> **持续维护中**：所有渠道均尽量附上**实测日期、真实到账情况与已过期辟谣**。觉得有用欢迎点右上角 **Star** 防走丢，也可以关注我的 X [@GANGDANwangw](https://x.com/GANGDANwangw)（后续会同步更新多模型分路由配置实战）。
 
 ---
 
