@@ -9,6 +9,8 @@
 持续追踪全网公开可用的 **免费 AI 模型、API 免费层额度与限时免费窗口存活状态**，重点适配 OpenAI 兼容协议与开源本地模型网关（如 [@yetone](https://github.com/yetone) 开源的 [Magpie](https://github.com/yetone/magpie)）。
 
 > **持续维护中**：所有渠道均尽量附上**实测日期、真实到账情况与已过期辟谣**。觉得有用欢迎点右上角 **Star** 防走丢，也可以关注我的 X [@GANGDANwangw](https://x.com/GANGDANwangw)（后续会同步更新多模型分路由配置实战）。
+>
+> 📖 **配套实测长文**：[穷人 Token 自由实战（上）：不开一家 AI 会员，本地聚合 6 家厂商、43 个免费模型（附白嫖总表）](https://x.com/GANGDANwangw/status/2126512318137999840)
 
 ---
 
