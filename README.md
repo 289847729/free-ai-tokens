@@ -10,6 +10,8 @@
 
 > **持续维护中（已接入 12 家供应商，本地暴露 155 个模型实例 / 全库 295 个目录）**：所有渠道均附上**实测日期、真实到账情况与已过期辟谣**。觉得有用欢迎点右上角 **Star** 防走丢，也可以关注我的 X [@GANGDANwangw](https://x.com/GANGDANwangw)。
 >
+> 🤖 **每日自动更新**：每天 09:00（北京时间）自动巡查全网新免费额度，核实后更新本表（Last Verified 徽章即最后核实日期）。
+>
 > 🤖 **懒人一键配路由**：领完各家免费模型后，直接把 [一键让 AI 自动配好 Magpie 5 维度路由 Prompt](prompts/magpie-auto-router.md) 发给 Claude Code / Antigravity / Muse / Codex，30 秒全自动建好 7 个专业分流组并测通！
 > 📖 **配套实测长文**：[穷人 Token 自由实战（上）：不开一家 AI 会员，本地聚合 6 家厂商、43 个免费模型（附白嫖总表）](https://x.com/GANGDANwangw/status/2126512318137999840)
 
