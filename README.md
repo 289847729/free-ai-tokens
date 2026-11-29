@@ -8,8 +8,9 @@
 
 持续追踪全网公开可用的 **免费 AI 模型、API 免费层额度与限时免费窗口存活状态**，重点适配 OpenAI / Anthropic 兼容协议与开源本地模型网关（如 [@yetone](https://github.com/yetone) 开源的 [Magpie](https://github.com/yetone/magpie)）。
 
-> **持续维护中（已接入 12 家供应商，本地暴露 155 个模型实例 / 全库 295 个目录）**：所有渠道均附上**实测日期、真实到账情况与已过期辟谣**。觉得有用欢迎点右上角 **Star** 防走丢，也可以关注我的 X [@GANGDANwangw](https://x.com/GANGDANwangw)（下篇更新多模型 5 维度智能分路由配置实战）。
+> **持续维护中（已接入 12 家供应商，本地暴露 155 个模型实例 / 全库 295 个目录）**：所有渠道均附上**实测日期、真实到账情况与已过期辟谣**。觉得有用欢迎点右上角 **Star** 防走丢，也可以关注我的 X [@GANGDANwangw](https://x.com/GANGDANwangw)。
 >
+> 🤖 **懒人一键配路由**：领完各家免费模型后，直接把 [一键让 AI 自动配好 Magpie 5 维度路由 Prompt](prompts/magpie-auto-router.md) 发给 Claude Code / Antigravity / Muse / Codex，30 秒全自动建好 7 个专业分流组并测通！
 > 📖 **配套实测长文**：[穷人 Token 自由实战（上）：不开一家 AI 会员，本地聚合 6 家厂商、43 个免费模型（附白嫖总表）](https://x.com/GANGDANwangw/status/2126512318137999840)
 
 ---
@@ -139,11 +140,21 @@ Thank you,
 
 ---
 
+## 🤖 五、一键让 AI 自动配置「5 维度智能路由组」（推荐）
+
+领完十几家厂商、上百个免费模型后，千万不要全塞进一个 `fast` 组——响应快的轻量 Flash 会抢走 90% 流量，旗舰全在吃灰；而且 `OpenCode Zen` 目录混有非免费模型，不加过滤直接报错。
+
+把下面的提示词文件直接喂给你的 AI 编程助手（Claude Code / Antigravity / Muse / Codex），它会**自动盘点你本机真实家底 → 按临期优先 / 旗舰锁会话 / 日常高速 / 看图长文 / 0 元过滤兜底拆池 → 挂载 7 条智能规则 → 自动发请求测通**：
+
+- 👉 **完整通用 Prompt（直接复制使用）**：[prompts/magpie-auto-router.md](prompts/magpie-auto-router.md)
+
+---
+
 ## 🗺️ Roadmap
 
 - [x] 完成首批 6 家供应商、43 个免费模型的实测核对（2026-11-28）
 - [x] **扩展至 12 家已接入供应商（本地暴露 155 个模型实例 / 295 个目录），补充 11-29 避坑实录**（2026-11-29）
-- [ ] 上线 Magpie 多模型 **5 维度智能路由与自动故障转移（Failover）** 配置脚本与（下）篇实测长文
+- [x] **上线「AI 一键配置 Magpie 5 维度智能路由与故障转移」通用 Prompt**（[查看提示词](prompts/magpie-auto-router.md)）
 - [ ] 补测 Kimi / DeepSeek / Google AI Studio（独立测试号）并持续更新存活状态
 
 ---
