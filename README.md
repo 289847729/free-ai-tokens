@@ -1,6 +1,6 @@
 # Free AI Tokens Tracker（全网免费 AI 模型 & 开发者额度状态追踪）
 
-[![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--12--05-10b981?style=flat-square)](#)
+[![Last Verified](https://img.shields.io/badge/Last%20Verified-2026--12--06-10b981?style=flat-square)](#)
 [![Channels](https://img.shields.io/badge/Channels-18%2B-38bdf8?style=flat-square)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-a855f7?style=flat-square)](.github/ISSUE_TEMPLATE/submit-provider.md)
@@ -26,11 +26,21 @@
 
 ---
 
-## 🔥 2026-12-05 临期与避坑速报
+## 🔥 2026-12-06 临期与避坑速报
 
 - **🚨 即将到期（路由优先消耗）**
-  - **Openference `Qwen4-35B-A3B-Uncensored-Free` 免费至 `2026-12-11`**（仅剩 6 天，路由优先消耗）；`Inkling-2-Mini-Uncensored-Free` 至 **`2026-12-31`**；`DeepSeek-V4.1-Flash-1017-Free` 免费期延至 **`2027-01-31`**（实时列表 `free_until` 字段，12-04 口径 12-31 已更新）。
+  - **Openference `Qwen4-35B-A3B-Uncensored-Free` 免费至 `2026-12-11`**（仅剩 5 天，路由优先消耗）；`Inkling-2-Mini-Uncensored-Free` 至 **`2026-12-31`**；`DeepSeek-V4.1-Flash-1017-Free` 免费期延至 **`2027-01-31`**（实时列表 `free_until` 字段，12-04 口径 12-31 已更新）。
   - 领取窗口均至 **`2026-12-31`**：**七牛云 Conatus**、**微信 AI 小程序成长计划**、**腾讯云 TokenHub**（新用户免费包领取截止；领到后额度自领取日起 1 年有效）。
+- **✅ 2026-12-06 新增待测（1 家，见第二节）**
+  - **Agnes AI（新加坡 Sapiens AI）**：官方文档已核实：默认 API Key 下 Flash 模型现价 **$0**（Angel User Trial 推广价，结束时间官方未公布）；文本 `agnes-3.0-flash`（512K 上下文）、生图 `agnes-image-2.5-flash` / 视频 `agnes-video-2.5-flash` 同为 $0；OpenAI 兼容 `https://apihub.agnes-ai.com/v1`（端点实测存在，需 Key）；免费 Key 约 10–20 RPM（来源口径不一，以控制台为准）；`agnes-2.5-flash` 已于 **2026-11-30** 退役，勿用。
+- **🔄 2026-12-06 实测变化**
+  - **OpenCode Zen 免费池 10 → 11**：新增 `tinsel-alpha-free`（2026-12-04 上线，限时免费推理模型，1M 上下文，工具调用 + 推理均支持，实时列表计价 $0）。
+  - **OpenRouter `:free` 仍为 12 个**，无变化；全库 471 → **464** 个模型。
+  - **Kilo Gateway 免费池仍为 11 个**，无变化；全库 467 → **460** 个模型。
+  - **OVHcloud 无变化**：今日实测 `/v1/models` 仍为 **33 个**端点。
+  - **Openference 无变化**：今日实测仍为 **67** 个模型，3 个免费聊天模型不变（`Qwen4-35B-A3B-Uncensored-Free` 免费至 12-11，仅剩 5 天）。
+  - **Novita AI 今日未核实**：官方 `GET /v1/models` 返回 **503**，`apodex/apodex-1.1-mini` 仍未确认，继续观察。
+  - **Hetzner Inference API 暂不收录**：第三方转述官方文档称实验期至 **2026-12-08** 结束；今日实测官方文档已改为按量计费口径、不再写明免费，免费状态未确认，待 12-08 后再看。
 - **❌ 已过期**
   - **商汤小浣熊 SenseNova**：`sensenova-6.8-flash` / `sensenova-6.8-flash-lite` 小浣熊侧限免已于 **`2026-12-01`** 到期；**SenseNova Token Plan ¥0/月公测免费档仍在**（`6.8 Flash Lite` / `U1 Fast`，每 5 小时 1,500 次免费请求），以控制台为准。
   - **腾讯 WorkBuddy 混元 HY4 Flash**：限免已于 **`2026-11-30 23:59`** 到期（约 100 万上下文，实测 ~150 TPS）；每日签到积分不受影响。
@@ -112,7 +122,7 @@
 
 ---
 
-## 二、OpenAI / Anthropic 兼容 API Key 免费池（12-05 新增 Fireworks AI / 讯飞星火待测，实测共 5 家已接入）
+## 二、OpenAI / Anthropic 兼容 API Key 免费池（12-06 新增 Agnes AI 待测，实测共 5 家已接入）
 
 通过命令行即可添加进本地网关，**`试用的模型` 请务必填写正在运行的聊天模型（勿留空）**：
 
@@ -126,7 +136,7 @@ magpie provider add <provider-name> sk-your-api-key
 | ✅ 已接入 | **智谱 Z.ai** | `https://open.bigmodel.cn/api/paas/v4`（OpenAI） | 新用户 **2000 万 Tokens 体验包**（据称永久有效）；`glm-4.7-flash` 等 8 个模型单价为 0；本地目录暴露 13 个模型（含 `glm-5.4` / `5.3` / `5.3-flash`） | **须手机号 + 身份证实名**；建 Key 渠道选「**智谱专用**」（选通用易 404）；旧 `glm-4.5-flash` 已下线 |
 | ✅ 已接入 | **硅基流动 SiliconFlow** | `https://api.siliconflow.cn/v1`（**推荐 Anthropic 协议**） | 新用户约 **¥16 额度** + 9B 以下开源模型（如 `Qwen3.5-9B`、`Qwen3.5-4B`）免费；全库 71 模型（本地已暴露 24 个） | 须实名；**Magpie 检测 OpenAI 20s 超时、Anthropic 3.9s 通过**（官方原生支持 `/v1/messages`，且免费冷启动较慢） |
 | ✅ 已接入 | **ModelScope 魔搭** | `https://api-inference.modelscope.cn/v1`（OpenAI） | 每天登录领 **250 魔粒**（轻量模型每次 0.5 魔粒）；全库 36 模型（本地已暴露 24 个，含 `Qwen3.5-397B-A17B`、`DeepSeek-V4-Pro`、`Kimi-K3.1-Pro`、`InternVL3_5-241B`） | **必须绑定已实名阿里云账号**且权限选「**全部权限**」；`Qwen/Qwen3-8B` 已无服务商支持，改用 `MiniMax/MiniMax-M1-80k` 或 `DeepSeek-V4-Pro` 测试 |
-| ✅ 已接入 | **OpenCode Zen** | `https://opencode.ai/zen/v1`（OpenAI，Key 填任意值如 `public`） | **免注册、免 Key、免绑卡**；实时免费 **10 个**：`mimo-v2.6-flash-free`、`deepseek-v4.1-flash-free`、`iceman-free`、`flint-40b-free`、`nemotron-3.5-super-vl-free`、`jev-1.13-free`、`nemotron-3.5-lightning-free`、`hy4-flash-free`、`seaglass-alpha-free`、`subq-savant-1.4-free`（12-04 上线，4M 上下文推理模型） | **仅限公开模型，只看 OpenAI 检测行**；共享免费池极易遇 `429 FreeUsageLimitError`；`deepseek-v4-flash-free` 等旧 ID 已下线；`big-pickle` 11-30、`beam-free` 12-02 已退出免费池；12-05 复测为 10 个，新增 `subq-savant-1.4-free`；**禁发敏感内容** |
+| ✅ 已接入 | **OpenCode Zen** | `https://opencode.ai/zen/v1`（OpenAI，Key 填任意值如 `public`） | **免注册、免 Key、免绑卡**；实时免费 **11 个**：`mimo-v2.6-flash-free`、`deepseek-v4.1-flash-free`、`iceman-free`、`flint-40b-free`、`nemotron-3.5-super-vl-free`、`jev-1.13-free`、`nemotron-3.5-lightning-free`、`hy4-flash-free`、`seaglass-alpha-free`、`subq-savant-1.4-free`（12-04 上线，4M 上下文推理模型）、`tinsel-alpha-free`（12-04 上线，限时免费推理模型，1M 上下文） | **仅限公开模型，只看 OpenAI 检测行**；共享免费池极易遇 `429 FreeUsageLimitError`；`deepseek-v4-flash-free` 等旧 ID 已下线；`big-pickle` 11-30、`beam-free` 12-02 已退出免费池；12-05 复测为 10 个，新增 `subq-savant-1.4-free`；**12-06 复测为 11 个，新增 `tinsel-alpha-free`**；**禁发敏感内容** |
 | ⏳ 待测 | **Kimi (Moonshot)** | `https://api.moonshot.cn/v1` | 国内站实名赠 **15 元代金券**（3 个月有效，无需绑卡）；试用 `kimi-k3.1-pro` | 国内站（`platform.kimi.com`）与国际站（`platform.kimi.ai`）账号不互通；K2 系列计划 2026 年底退场 |
 | ⏳ 待测 | **DeepSeek 官方** | `https://api.deepseek.com/v1` | 网传赠金无官方统一承诺 | 注册后先看余额页，有赠金再接，无则跳过 |
 | ⏳ 待测 | **Inception** | `https://api.inceptionlabs.ai/v1`（OpenAI） | 每新 Key 送 **1 亿免费 Tokens**（Mercury 3 扩散式 LLM，100 万上下文；免费档限速提升 10 倍）；试用模型 `mercury-3` | 官方博客已核实；有效期未注明，以控制台为准；Mercury 2 / 2.5 已不对新用户开放 |
@@ -145,6 +155,7 @@ magpie provider add <provider-name> sk-your-api-key
 | ⏳ 待测 | **Openference** | `https://api.openference.com/v1`（OpenAI） | 3 个免费模型（$0 计价）：`DeepSeek-V4.1-Flash-1017-Free`（至 2027-01-31）、`Inkling-2-Mini-Uncensored-Free`（至 12-31）、`Qwen4-35B-A3B-Uncensored-Free`（至 12-11）；`GLM-5.3-Flash-Free` 已下线 | 官方文档 + 实时 `GET /v1/models`（67 个模型）双核实（2026-12-05）；⚠️ 无套餐账号需账上至少 **$1** 余额（免费调用不扣费，不足报 402） |
 | ⏳ 待测 | **Fireworks AI** | `https://api.fireworks.ai/inference/v1`（OpenAI） | 新用户 **$1 一次性试用额度**，免绑卡；10 RPM；试用模型 `accounts/fireworks/models/glm-5p3-flash` | 官方计费 FAQ + Quickstart 已核实（2026-12-05）；**无长期免费层**，用完即暂停账号直至绑支付方式；$1 在 DeepSeek-V4-Flash 上约合 ~700 万输入 Tokens（第三方口径，未核实） |
 | ⏳ 待测 | **讯飞星火 Spark** | `https://spark-api-open.xf-yun.com/v1`（OpenAI） | `lite` 模型**永久免费**（官方文档口径）；另有 Spark-X2.6 新用户 10 亿 Tokens / 31 天（未核实） | 官方 HTTP 调用文档已核实（2026-12-05）：「支持免费使用」；**须实名认证**；X2.6 赠额领取页注意取消自动续扣勾选（第三方提醒） |
+| ⏳ 待测 | **Agnes AI** | `https://apihub.agnes-ai.com/v1`（OpenAI；另支持 Anthropic `/v1/messages`） | 默认 Key 下 Flash 模型现价 **$0**（Angel User Trial 推广价，结束时间官方未公布）；试用 `agnes-3.0-flash`（512K 上下文），另有生图/视频 Flash 模型同为 $0 | 官方文档已核实（2026-12-06）：端点实测存在（401 需 Key）；免费 Key 约 10–20 RPM（来源口径不一，以控制台为准）；`agnes-2.5-flash` 已于 11-30 退役；免费期结束时间未公布，领到即用、临期优先 |
 | ⚠️ 风控拦截 | **Groq** | `https://api.groq.com/openai/v1` | 免费档仅剩 `openai/gpt-oss-120b`、`openai/gpt-oss-20b`、`qwen/qwen3.8-27b`（30 RPM / 1,000 RPD / 8K TPM / 200K TPD） | 注册遇 `signup_blocked`，须**住宅宽带直连**（`DIRECT`）；`llama-3.3-70b-versatile` 已于 2026-08-16 停用 |
 | ⚠️ 风控拦截 | **OpenRouter `:free`** | `https://openrouter.ai/api/v1` | 未充值每天限 **50 次请求**；当前实时免费 **12 个**：`nvidia/nemotron-3-ultra-550b-a55b:free`、`google/gemma-4-31b-it:free`、`google/gemma-4-26b-a4b-it:free`、`baidu/ernie-5.5-flash-preview:free`、`liquid/lfm-3-1.7b:free`、`recursive/flint-v1.1:free`、`~recursive/flint-latest:free`、`nvidia/nemotron-3.5-super-vl:free`、`nvidia/nemotron-3.5-lightning:free`、`nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`、`scaledown/toolcall:free`、`particle-ai/particle-1:free` | 注册拦截机房 IP（须住宅宽带直连）；`deepseek/deepseek-chat-v3.1:free` 已下线，新增 `scaledown/toolcall:free`（12-02 实测）；12-03 实测：`flint-v1.0:free` 改名 `v1.1`，新增 `~recursive/flint-latest:free`；**12-04 实测：`particle-ai/particle-1:free` 12-02 下线后回归，共 12 个，全库 469 → 468**；**12-05 实测：仍为 12 个，全库 468 → 471** |
 | ⚠️ +86 死结 | **NVIDIA NIM** | `https://integrate.api.nvidia.com/v1` | 约 40 RPM / 10,000 次/天（193+ 开源模型） | 新号易遇 `No API Key Permissions`（去模型页点 `Get API Key` 触发开通），且 `+86` 手机验证收不到码，须发邮件人工核验（见附录） |
@@ -216,7 +227,7 @@ Thank you,
 - [x] 完成首批 6 家供应商、43 个免费模型的实测核对（2026-11-28）
 - [x] **扩展至 12 家已接入供应商（本地暴露 155 个模型实例 / 295 个目录），补充 11-29 避坑实录**（2026-11-29）
 - [x] **上线「AI 一键配置 Magpie 5 维度智能路由与故障转移」通用 Prompt**（[查看提示词](prompts/magpie-auto-router.md)）
-- [ ] 补测 Kimi / DeepSeek / Google AI Studio / Inception / 百度千帆 / 阿里云百炼 / Cloudflare Workers AI / Cerebras / Cohere / OVHcloud / Kilo Gateway / 七牛云 Conatus / Mistral / 腾讯云 TokenHub / 书生·端砚 / Zro / Openference / Fireworks AI / 讯飞星火（独立测试号）并持续更新存活状态
+- [ ] 补测 Kimi / DeepSeek / Google AI Studio / Inception / 百度千帆 / 阿里云百炼 / Cloudflare Workers AI / Cerebras / Cohere / OVHcloud / Kilo Gateway / 七牛云 Conatus / Mistral / 腾讯云 TokenHub / 书生·端砚 / Zro / Openference / Fireworks AI / 讯飞星火 / Agnes AI（独立测试号）并持续更新存活状态
 
 ---
 
